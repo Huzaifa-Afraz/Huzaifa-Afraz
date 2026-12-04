@@ -2,7 +2,7 @@
 
 **Lead Full-Stack Engineer** · Node.js · NestJS · TypeScript · React/Next.js · PostgreSQL · AWS
 
-📍 Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/huzaifa-afraz) · [Portfolio](https://huzaifa-afraz.github.io/huzaifaportfolio/) · huzaifaafraz90@gmail.com
+📍 Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/huzaifa-afraz) · huzaifaafraz90@gmail.com
 
 ---
 
